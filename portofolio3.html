@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <script>
+    tailwind.config = {
+    theme: {
+        extend: {
+        fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+        },
+        colors: {
+            darkbg: '#1c1d20',
+            cardbg: '#232428',
+            subtle: '#8a8d93',
+        }
+    }
+}
+    }
+</script>
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+    }
+</style>
+    <title>Document</title>
+</head>
+<body class="bg-[#2c2e33] text-white font-sans antialiased selection:bg-white selection:text-darkbg">
+    <div class="max-w-6xl mx-auto px-4 py-12 space-y-16">
+
+        <section id="home" class="relative bg-darkbg min-h-[620px] shadow-2xl p-14 flex flex-col justify-between overflow-hidden">
+            <header class="flex items-center justify-between text-xs tracking-[0.2em] uppercase">
+                <a href="" class="font-bold text-sm tracking-[0.2em]">DAffa</a>
+                <nav class="flex items-center gap-8 text-subtle">
+                    <a href="" class="hover:text-white transition">Project</a>
+                    <a href="" class="hover:text-white transition">contact</a>
+                </nav>
+            </header>
+
+            <div class="my-auto text-center">
+                <p class="text-[10px] tracking-[0.35em] text-subtle uppercase mb-2">I Am</p>
+                <h1 class="text-7xl font-extrabold tracking-[0.22em] uppercase">Daffa</h1>
+                <div class="mt-5 flex justify-end max-w-md mx-auto pr-8">
+                    <span class="text-[9px] tracking-[0.3em] text-subtle uppercase leading-relaxed text-right">
+                        A Special <br> Web Designer
+                    </span>
+                </div>
+            </div>
+
+            <div class="flex items-end justify-between">
+                <div class="flex flex-col gap-5">
+                    <a href="#home" class="w-1.5 h-1.5 rounded-full"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#project" class="w-1.5 h-1.5 rounded-full bg-subtle/40 hover:bg-white transition"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="#contact" class="w-1.5 h-1.5 rounded-full bg-subtle/40 hover:bg-white transition"><i class="fa-brands fa-square-x-twitter"></i></a>
+                </div>
+                <a href="" class="text-[9px] tracking-[0.3em] text-subtle uppercase hover:text-white transition [writing-mode:vertical-rl]">Scroll</a>
+            </div>
+        </section>
+
+        <section id="project" class="bg-darkbg relative min-h-[620px] shadow-2xl p-14 flex flex-col justify-between">
+
+            <header class="flex items-center justify-between text-xs tracking-[0.25em] uppercase">
+                <a href="" class="font-bold text-sm tracking-[0.2em]">Daffa</a>
+                <nav class="flex items-center gap-8 text-subtle">
+                    <a href="" class="hover:text-white transition">project</a>
+                    <a href="" class="hover:text-white transition">contact</a>
+                </nav>
+            </header>
+
+        <div class="my-10 grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+       
+        <div class="md:col-span-3 space-y-6">
+        <div class="aspect-square bg-cardbg overflow-hidden group relative">
+            <img src="https://images.unsplash.com/photo-1619410283995-43d9134e7656?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Project 1" class="w-full h-full object-cover opacity-75 group-hover:scale-105 transition duration-500">
+        </div>
+        <div class="aspect-square bg-cardbg overflow-hidden group relative">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Project 2" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition duration-500">
+        </div>
+        </div>
+
+        
+        <div class="md:col-span-6">
+        <div class="aspect-[4/3] bg-cardbg shadow-xl overflow-hidden group relative border border-white/5">
+            <img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Featured Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        </div>
+        </div>
+
+        
+        <div class="md:col-span-3 space-y-4">
+        <div class="aspect-square bg-cardbg overflow-hidden group relative">
+            <img src="https://images.unsplash.com/photo-1670057037226-b3d65909424f?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Project 3" class="w-full h-full object-cover opacity-85 group-hover:scale-105 transition duration-500">
+        </div>
+        <p class="text-2xl font-extrabold tracking-[0.2em] text-white/10 uppercase select-none text-center">
+            Daffa
+        </p>
+        </div>
+    </div>
+
+
+    <div class="flex items-end justify-between gap-4">
+        <div class="flex flex-col gap-5">
+        <a href="#home" class="w-1.5 h-1.5 rounded-full"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#project" class="w-1.5 h-1.5 rounded-full bg-subtle/40 hover:bg-white transition"><i class="fa-brands fa-square-instagram"></i></a>
+                    <a href="#contact" class="w-1.5 h-1.5 rounded-full bg-subtle/40 hover:bg-white transition"><i class="fa-brands fa-square-x-twitter"></i></a>
+        </div>
+
+        <p class="text-[11px] text-subtle text-center max-w-md mx-auto leading-relaxed">
+        I Am a design company providing custom digital solutions tailored to your needs. Your satisfaction is our greatest driving force.
+        </p>
+
+        <a href="#contact" class="text-[9px] tracking-[0.3em] text-subtle uppercase hover:text-white transition [writing-mode:vertical-rl]">
+        Scroll
+        </a>
+    </div>
+
+        </section>
+        
+        <section id="contact" class="relative bg-darkbg min-h-[540px] md:min-h-[620px] shadow-2xl p-8 md:p-14 flex flex-col justify-between">
+
+    <header class="flex items-center justify-between text-xs tracking-[0.25em] uppercase">
+        <a href="#home" class="font-bold text-sm tracking-[0.2em]">Daffa</a>
+        <nav class="flex items-center gap-8 text-subtle">
+        <a href="#projects" class="hover:text-white transition">Projects</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+        </nav>
+    </header>
+
+
+    <div class="my-10 grid grid-cols-1 md:grid-cols-2 gap-12 items-center max-w-4xl mx-auto w-full">
+        
+        <div class="text-center space-y-8">
+        <div>
+            <h2 class="text-lg font-bold tracking-[0.25em] uppercase mb-3">Contact</h2>
+            <p class="text-[11px] text-subtle leading-relaxed max-w-xs mx-auto">
+            If you are interested in our designs and services, please contact us anytime or visit our studio.
+            </p>
+        </div>
+
+        <div>
+            <h3 class="text-xs font-semibold tracking-[0.2em] uppercase mb-2">Address</h3>
+            <p class="text-[11px] text-subtle leading-relaxed">
+            Jl. Raya Ratu Kalinyamat No.06<br>
+            Indonesia 12190
+            </p>
+        </div>
+
+        <div>
+            <h3 class="text-xs font-semibold tracking-[0.2em] uppercase mb-2">E-mail</h3>
+            <p class="text-[11px] text-subtle">daffaputra@gmail.com</p>
+        </div>
+        </div>
+
+    
+        <div class="bg-cardbg p-8 md:p-10 shadow-2xl border border-white/5">
+        <h2 class="text-sm font-bold tracking-[0.25em] uppercase text-center mb-8">
+            Contact Form
+        </h2>
+        <form class="space-y-5">
+            <div>
+            <input type="text" placeholder="Your Name" class="w-full bg-transparent border-b border-subtle/30 py-2 text-xs text-white placeholder-subtle/60 focus:outline-none focus:border-white transition">
+            </div>
+            <div>
+            <input type="email" placeholder="Your E-mail" class="w-full bg-transparent border-b border-subtle/30 py-2 text-xs text-white placeholder-subtle/60 focus:outline-none focus:border-white transition">
+            </div>
+            <div>
+            <input type="text" placeholder="Subject" class="w-full bg-transparent border-b border-subtle/30 py-2 text-xs text-white placeholder-subtle/60 focus:outline-none focus:border-white transition">
+            </div>
+            <div>
+            <textarea rows="2" placeholder="Message" class="w-full bg-transparent border-b border-subtle/30 py-2 text-xs text-white placeholder-subtle/60 focus:outline-none focus:border-white transition resize-none"></textarea>
+            </div>
+            <div class="pt-4 text-center">
+            <button type="submit" class="px-8 py-2.5 border border-subtle/40 text-[10px] tracking-[0.25em] uppercase hover:bg-white hover:text-darkbg hover:border-white transition">
+                Send Message
+            </button>
+            </div>
+        </form>
+        </div>
+    </div>
+
+    
+    <div class="flex items-end justify-between">
+        <div class="flex flex-col gap-2.5">
+        <a href="#home" class="w-1.5 h-1.5 rounded-full bg-subtle/40 hover:bg-white transition"></a>
+    </div>
+</body>
+</html>
